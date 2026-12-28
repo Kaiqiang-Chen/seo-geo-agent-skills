@@ -1,0 +1,94 @@
+{
+  "company": "Example Company",
+  "domain": "example.com",
+  "brandPattern": "example|示例品牌",
+  "brandTrustPattern": "\\b(?:reviews?|legit|scams?|trustworthy|worth it|is .+ safe|real or fake)\\b|评价|靠谱|真假",
+  "backlinkQuality": {
+    "spamScoreThreshold": 60
+  },
+  "market": "US",
+  "language": "en",
+  "reportTimezone": "UTC",
+  "events": {
+    "signup": "待配置",
+    "activation": "待配置",
+    "paid": "后端真实付款"
+  },
+  "pageTypes": [
+    {
+      "name": "博客",
+      "pattern": "^/blog/"
+    },
+    {
+      "name": "工具",
+      "pattern": "^/tools?/"
+    },
+    {
+      "name": "首页",
+      "pattern": "^/$"
+    }
+  ],
+  "excludedLocalePrefixes": [
+    "/zh/",
+    "/ja/",
+    "/de/",
+    "/es/"
+  ],
+  "recentPageChanges": [],
+  "gsc": {
+    "property": "sc-domain:example.com",
+    "country": "usa",
+    "days": 28,
+    "maxRows": 100000
+  },
+  "opportunities": {
+    "minImpressions": 100,
+    "minPreviousClicks": 10,
+    "observationDays": 28
+  },
+  "freshnessDays": 4,
+  "disabledModules": [],
+  "daily": {
+    "dashboardUrl": "http://127.0.0.1:8787",
+    "delivery": {
+      "enabled": false,
+      "provider": "none",
+      "recipients": []
+    },
+    "schedule": {
+      "enabled": false,
+      "timezone": "UTC",
+      "main": "10:00",
+      "compensation": "11:00–20:30，每 30 分钟；只补未完成目标"
+    },
+    "seo": {
+      "requiredModules": [
+        "channels",
+        "landing",
+        "brand",
+        "actions"
+      ],
+      "dailyModules": [
+        "channels",
+        "landing"
+      ],
+      "maxLagDays": 4,
+      "maxAgeHours": 30
+    },
+    "gtm": {
+      "requiredModules": [
+        "gtm-overview",
+        "gtm-channels",
+        "funnel",
+        "daily"
+      ],
+      "dailyModules": [
+        "gtm-overview",
+        "gtm-channels",
+        "funnel"
+      ],
+      "maxLagDays": 7,
+      "maxAgeHours": 30
+    }
+  }
+}

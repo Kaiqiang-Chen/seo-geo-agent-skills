@@ -1,0 +1,7 @@
+.env
+*service-account*.json
+snapshot.json
+snapshot.json.tmp
+gtm-snapshot.json
+media-manifest.json
+reports/

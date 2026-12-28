@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SEO / GEO 工作台 · v2</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <aside>
+    <b>SEARCH<br>WORKSPACE<span>SEO / GEO · v2</span></b>
+    <nav id="nav"></nav>
+    <small>可迁移看板 · v2<br>A/B 摘要 → 拆解 → 行动</small>
+  </aside>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">ORGANIC &amp; GEO GROWTH</p>
+        <h1 id="title">SEO / GEO 工作台</h1>
+        <p id="company"></p>
+      </div>
+      <div class="controls">
+        <select id="mode" aria-label="数据模式">
+          <option value="demo">演示数据</option>
+          <option value="snapshot">真实快照</option>
+        </select>
+        <button id="glossary-btn" type="button" title="查看核心指标与口径释义">? 口径速查</button>
+        <button id="theme-btn" type="button" title="切换浅色/深色主题">切换主题</button>
+        <button id="refresh" type="button">刷新</button>
+      </div>
+    </header>
+    <div id="glossary" class="glossary" hidden>
+      <strong>核心口径速查（防误读）</strong>
+      <ul>
+        <li><b>跨口径参考汇总（≈）</b>：如「SEO 总贡献 = 非品牌搜索 + 免费商品/列表 + 多平台分发」，因来源归因模型不同，仅作管理层趋势参考，不替代单一源原始总盘。</li>
+        <li><b>品牌信任验证（brand_trust）vs 品牌导航（brand_nav）</b>：<code>reviews / legit / scam</code> 等购前验证词从品牌词中只读拆出，帮助评估口碑防守，<b>不改变非品牌总计</b>。</li>
+        <li><b>缺失（—）≠ 0</b>：未接入、未采集（如社媒平台内曝光）或匿名查询差额一律保留 <code>null</code> 并显示 <code>—</code>，绝不补 0 误导均值与环比。</li>
+        <li><b>外链 DR 滞后与质量过滤</b>：第三方 DR 变动通常滞后 2–4 周（建议按月看趋势）；新增引用域应过滤 <code>nofollow</code> 与高垃圾分（当前配置 <code>spamScore ≥ <span id="spam-cap-val">60</span></code>）。</li>
+        <li><b>GEO 口径分列</b>：AI 到站引荐、对话引用 vs 购物卡、多轮采样稳定度（浏览器实测 vs API 近似）分列展示，不混画成同一漏斗。</li>
+      </ul>
+    </div>
+    <div id="notice" role="status"></div>
+    <div class="toolbar">
+      <label>筛选明细 <input id="filter" placeholder="输入页面、渠道、域名或关键词"></label>
+      <span id="meta"></span>
+    </div>
+    <div id="content"></div>
+    <footer>同一模块使用同一口径比较；跨口径参考汇总统一标 ≈，不同源原始值不直接相加。未知值显示 —。</footer>
+  </main>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>

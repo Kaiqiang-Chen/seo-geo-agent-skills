@@ -1,0 +1,16 @@
+# Generated runtime artifacts & local secrets (never commit)
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+fanout-*/
+*.sse.txt
+progress.log
+reports/
+snapshot.json
+gtm-snapshot.json
+raw_paid/
+raw_wayback/
+.claude/
+.codex/

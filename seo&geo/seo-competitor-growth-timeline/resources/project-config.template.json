@@ -1,0 +1,59 @@
+{
+  "project_slug": "your-niche-competitor-growth-timeline",
+  "project_title": "你的赛道名称 · 竞品 SEO 增长时间轴与归因调研",
+  "run_date": "YYYY-MM-DD",
+  "paths": {
+    "data_dir": "04-data/competitors/growth-timeline-YYYY-MM-DD",
+    "screenshots_dir": "05-reports/screenshots/growth-timeline-YYYY-MM-DD",
+    "html_dashboard_dir": "05-reports/competitor-growth-timeline-YYYY-MM-DD",
+    "report_md": "01-research/competitors/YYYY-MM-DD-competitor-growth-timeline.md"
+  },
+  "our_site": {
+    "domain": "brand.example",
+    "display_name": "YourBrand"
+  },
+  "target_market": {
+    "location_code": 2840,
+    "language_code": "en",
+    "history_date_from": "2020-10-01",
+    "history_date_to": "YYYY-MM-01",
+    "backlinks_date_from": "2019-01-01",
+    "backlinks_date_to": "YYYY-MM-01",
+    "serp_date_from": "YYYY-MM-DD",
+    "serp_date_to": "YYYY-MM-DD"
+  },
+  "core_keywords": [
+    "primary commercial keyword 1",
+    "primary commercial keyword 2",
+    "primary commercial keyword 3",
+    "primary commercial keyword 4",
+    "primary commercial keyword 5"
+  ],
+  "serp_bump_keyword": "primary commercial keyword 1",
+  "paid_api": {
+    "provider": "dataforseo",
+    "base_url": "https://api.dataforseo.com",
+    "api_key_env": "DATAFORSEO_API_TOKEN",
+    "fallback_env_file": "",
+    "budget_usd": 6.0,
+    "probe_first": true,
+    "note": "默认对接 DataForSEO 官方 API；若使用第三方兼容聚合代理，按实际替换 base_url 与 api_key_env"
+  },
+  "denoising_rules": {
+    "brand_share_high_threshold_pct": 40.0,
+    "parasite_etv_share_trap_threshold_pct": 15.0,
+    "parasite_etv_share_operator": ">=",
+    "homepage_redesign_min_pct_change": 0.35,
+    "homepage_redesign_min_bytes_diff": 3000,
+    "pulse_anomalies": []
+  },
+  "chart_defaults": {
+    "viewport_width": 1440,
+    "viewport_height": 860,
+    "device_scale_factor": 2,
+    "curve_headroom_ratio": 0.86,
+    "terminal_min_gap_px": 23,
+    "overview_terminal_min_gap_px": 20,
+    "stagnant_locked_max_etv": 10.0
+  }
+}

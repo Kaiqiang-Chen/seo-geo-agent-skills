@@ -1,0 +1,67 @@
+[
+  {
+    "domain": "legacy-leader.example",
+    "display_name": "Legacy Leader",
+    "group": "legacy",
+    "badge": "老牌标杆",
+    "brand_tokens": ["legacyleader", "legacy leader"],
+    "filter_pulse": true,
+    "start_ym": "2021-01",
+    "pulse_pos": "auto",
+    "exclude_from_overview_chart": true,
+    "live_override": null
+  },
+  {
+    "domain": "fast-riser.example",
+    "display_name": "Fast Riser",
+    "group": "benchmark",
+    "badge": "非品牌新黑马",
+    "brand_tokens": ["fastriser", "fast riser"],
+    "filter_pulse": true,
+    "start_ym": "2025-01",
+    "pulse_pos": "auto",
+    "exclude_from_overview_chart": false,
+    "live_override": null
+  },
+  {
+    "domain": "suspected-trap.example",
+    "display_name": "Suspected Trap",
+    "group": "trap",
+    "badge": "疑似注水/高品牌占比",
+    "brand_tokens": ["suspectedtrap", "suspected trap"],
+    "filter_pulse": true,
+    "start_ym": "2025-01",
+    "pulse_pos": "below",
+    "exclude_from_overview_chart": false,
+    "live_override": null
+  },
+  {
+    "domain": "stagnant-peer.example",
+    "display_name": "Stagnant Peer",
+    "group": "stagnant",
+    "badge": "停滞反面",
+    "brand_tokens": ["stagnantpeer", "stagnant peer"],
+    "filter_pulse": false,
+    "start_ym": "2025-01",
+    "pulse_pos": "auto",
+    "exclude_from_overview_chart": false,
+    "live_override": null
+  },
+  {
+    "domain": "brand.example",
+    "display_name": "YourBrand (我方)",
+    "group": "us",
+    "badge": "我方基线",
+    "brand_tokens": ["yourbrand", "your brand"],
+    "filter_pulse": false,
+    "start_ym": "YYYY-MM",
+    "pulse_pos": "auto",
+    "exclude_from_overview_chart": false,
+    "live_override": {
+      "ym": "YYYY-MM*",
+      "etv": 0,
+      "top10": 0,
+      "note": "如有当月最新实时抓取点，标星号区分月度归档"
+    }
+  }
+]

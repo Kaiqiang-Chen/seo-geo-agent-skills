@@ -1,0 +1,1050 @@
+{
+  "schemaVersion": 1,
+  "mode": "demo",
+  "generatedAt": "2026-09-17T00:00:00Z",
+  "sections": [
+    {
+      "id": "overview",
+      "title": "搜索表现",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "仅演示；品牌+非品牌命名查询不等于站点总量；数值为虚构",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "指标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "本期",
+          "type": "number",
+          "previousKey": "previous"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "非品牌命名查询点击",
+          "value": 420,
+          "previous": 350
+        },
+        {
+          "metric": "Google 总点击",
+          "value": 690,
+          "previous": 620
+        },
+        {
+          "metric": "Google 总曝光",
+          "value": 36000,
+          "previous": 30000
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "title": "SEO 渠道转化",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "虚构首访 Cohort；注册/激活/付费同一人群，转化率=注册÷首访 UV；不是 GSC query 逐人归因",
+      "columns": [
+        {
+          "key": "channel",
+          "label": "渠道",
+          "type": "text"
+        },
+        {
+          "key": "visitors",
+          "label": "首访 UV",
+          "type": "number",
+          "previousKey": "prevVisitors"
+        },
+        {
+          "key": "signups",
+          "label": "注册",
+          "type": "number",
+          "previousKey": "prevSignups"
+        },
+        {
+          "key": "activation",
+          "label": "激活",
+          "type": "number",
+          "previousKey": "prevActivation"
+        },
+        {
+          "key": "paid",
+          "label": "付费",
+          "type": "number",
+          "previousKey": "prevPaid"
+        },
+        {
+          "key": "rate",
+          "label": "注册转化率",
+          "type": "percent",
+          "previousKey": "prevRate"
+        }
+      ],
+      "rows": [
+        {
+          "channel": "内容首落地（非品牌代理）",
+          "visitors": 300,
+          "prevVisitors": 240,
+          "signups": 24,
+          "prevSignups": 18,
+          "activation": 12,
+          "prevActivation": 10,
+          "paid": 4,
+          "prevPaid": 3,
+          "rate": 0.08,
+          "prevRate": 0.075,
+          "id": "nonbrand_search"
+        },
+        {
+          "channel": "内容媒体引荐",
+          "visitors": 120,
+          "prevVisitors": 96,
+          "signups": 10,
+          "prevSignups": 8,
+          "activation": 5,
+          "prevActivation": 3,
+          "paid": 2,
+          "prevPaid": 1,
+          "rate": 0.08333333333333333,
+          "prevRate": 0.08333333333333333
+        },
+        {
+          "channel": "基础导航",
+          "visitors": 80,
+          "prevVisitors": 64,
+          "signups": 3,
+          "prevSignups": 2,
+          "activation": 1,
+          "prevActivation": 0,
+          "paid": 0,
+          "prevPaid": 0,
+          "rate": 0.0375,
+          "prevRate": 0.03125
+        },
+        {
+          "channel": "客座博客",
+          "visitors": 45,
+          "prevVisitors": 36,
+          "signups": 4,
+          "prevSignups": 3,
+          "activation": 2,
+          "prevActivation": 0,
+          "paid": 1,
+          "prevPaid": 0,
+          "rate": 0.08888888888888889,
+          "prevRate": 0.08333333333333333
+        },
+        {
+          "channel": "AI 助手引荐",
+          "visitors": 60,
+          "prevVisitors": 48,
+          "signups": 8,
+          "prevSignups": 5,
+          "activation": 4,
+          "prevActivation": 2,
+          "paid": 1,
+          "prevPaid": 0,
+          "rate": 0.13333333333333333,
+          "prevRate": 0.10416666666666667
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "核心巡检与行动建议",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "仅演示：不足 3 条不凑数，非自动发布建议",
+      "columns": [
+        {
+          "key": "title",
+          "label": "事项",
+          "type": "text"
+        }
+      ],
+      "rows": [
+        {
+          "kind": "anomaly",
+          "priority": "P1",
+          "title": "页面点击下滑待核验",
+          "evidence": "示例页点击 80 → 35",
+          "judgement": "信号不足以证明原因",
+          "action": "查看 SERP 与页面改动记录",
+          "prerequisite": "确认不是数据延迟或近期改动",
+          "acceptance": "明确原因与观察窗口",
+          "owner": "SEO 负责人",
+          "sourceUrl": "https://example.com/blog/sample",
+          "observedAt": "2026-09-15",
+          "source": "gsc"
+        },
+        {
+          "kind": "opportunity",
+          "priority": "P2",
+          "title": "高曝光页面 CTR 候选",
+          "evidence": "示例页 1000 曝光 / 10 点击",
+          "judgement": "可能存在展示或意图问题",
+          "action": "核验目标市场 SERP 后评估标题",
+          "prerequisite": "排除品牌词与近期修改",
+          "acceptance": "记录假设与 28 天复查日期",
+          "owner": "SEO 负责人",
+          "sourceUrl": "https://example.com/tools/sample",
+          "observedAt": "2026-09-15",
+          "source": "gsc"
+        }
+      ]
+    },
+    {
+      "id": "goals",
+      "title": "目标与进度",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "演示目标；迁移必须重新填写周期与基线",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "目标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "当前",
+          "type": "number",
+          "previousKey": "previous"
+        },
+        {
+          "key": "target",
+          "label": "承诺目标",
+          "type": "number"
+        },
+        {
+          "key": "stretch",
+          "label": "挑战目标",
+          "type": "number"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "非品牌点击",
+          "value": 420,
+          "previous": 350,
+          "target": 600,
+          "stretch": 800
+        }
+      ]
+    },
+    {
+      "id": "referrals",
+      "title": "站外引荐域名转化",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "同一首访人群；主动归类需新公司提交记录佐证",
+      "columns": [
+        {
+          "key": "domain",
+          "label": "域名",
+          "type": "text"
+        },
+        {
+          "key": "category",
+          "label": "分类",
+          "type": "text"
+        },
+        {
+          "key": "uv",
+          "label": "首访 UV",
+          "type": "number",
+          "previousKey": "prevUv"
+        },
+        {
+          "key": "signups",
+          "label": "注册",
+          "type": "number",
+          "previousKey": "prevSignups"
+        }
+      ],
+      "rows": [
+        {
+          "domain": "directory.example",
+          "category": "基础导航（示例）",
+          "uv": 40,
+          "prevUv": 32,
+          "signups": 2,
+          "prevSignups": 1
+        }
+      ]
+    },
+    {
+      "id": "backlinks",
+      "title": "引用域名得失",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "虚构引用域名快照；失链原因应先核验再建议恢复",
+      "columns": [
+        {
+          "key": "domain",
+          "label": "域名",
+          "type": "text"
+        },
+        {
+          "key": "status",
+          "label": "NEW / LOST / ALL",
+          "type": "text"
+        },
+        {
+          "key": "dr",
+          "label": "Ahrefs DR",
+          "type": "number",
+          "previousKey": "prevDr"
+        },
+        {
+          "key": "follow",
+          "label": "链接类型",
+          "type": "text"
+        },
+        {
+          "key": "sourceUrl",
+          "label": "证据",
+          "type": "url"
+        }
+      ],
+      "rows": [
+        {
+          "domain": "publisher.example",
+          "status": "NEW",
+          "dr": 35,
+          "prevDr": 34,
+          "follow": "dofollow",
+          "sourceUrl": "https://example.com/reference"
+        },
+        {
+          "domain": "archive.example",
+          "status": "LOST",
+          "dr": null,
+          "prevDr": null,
+          "follow": "unknown",
+          "sourceUrl": "https://example.com/archive"
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "title": "页面流量",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "GSC 页面维度；演示数据，不能与查询明细相加",
+      "columns": [
+        {
+          "key": "page",
+          "label": "页面",
+          "type": "url"
+        },
+        {
+          "key": "clicks",
+          "label": "点击",
+          "type": "number",
+          "previousKey": "previousClicks"
+        },
+        {
+          "key": "impressions",
+          "label": "曝光",
+          "type": "number",
+          "previousKey": "previousImpressions"
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "type": "percent",
+          "previousKey": "previousCtr"
+        },
+        {
+          "key": "position",
+          "label": "排名",
+          "type": "position",
+          "previousKey": "previousPosition"
+        }
+      ],
+      "rows": [
+        {
+          "page": "https://example.com/blog/sample",
+          "clicks": 35,
+          "previousClicks": 80,
+          "impressions": 1000,
+          "previousImpressions": 1200,
+          "ctr": 0.035,
+          "previousCtr": 0.06666666666666667,
+          "position": 8,
+          "previousPosition": 5
+        },
+        {
+          "page": "https://example.com/tools/sample",
+          "clicks": 65,
+          "previousClicks": 50,
+          "impressions": 2500,
+          "previousImpressions": 2200,
+          "ctr": 0.026,
+          "previousCtr": 0.022727272727272728,
+          "position": 5.4,
+          "previousPosition": 6.8
+        }
+      ]
+    },
+    {
+      "id": "queries",
+      "title": "搜索词分布",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "仅命名查询；匿名查询未分配品牌类别",
+      "columns": [
+        {
+          "key": "query",
+          "label": "查询",
+          "type": "text"
+        },
+        {
+          "key": "brand",
+          "label": "分类",
+          "type": "text"
+        },
+        {
+          "key": "clicks",
+          "label": "点击",
+          "type": "number",
+          "previousKey": "previousClicks"
+        },
+        {
+          "key": "impressions",
+          "label": "曝光",
+          "type": "number",
+          "previousKey": "previousImpressions"
+        },
+        {
+          "key": "ctr",
+          "label": "CTR",
+          "type": "percent",
+          "previousKey": "previousCtr"
+        },
+        {
+          "key": "position",
+          "label": "排名",
+          "type": "position",
+          "previousKey": "previousPosition"
+        }
+      ],
+      "rows": [
+        {
+          "query": "example platform",
+          "brand": "品牌",
+          "clicks": 35,
+          "previousClicks": 80,
+          "impressions": 1000,
+          "previousImpressions": 1200,
+          "ctr": 0.035,
+          "previousCtr": 0.06666666666666667,
+          "position": 8,
+          "previousPosition": 5
+        },
+        {
+          "query": "sample workflow tool",
+          "brand": "非品牌",
+          "clicks": 65,
+          "previousClicks": 50,
+          "impressions": 2500,
+          "previousImpressions": 2200,
+          "ctr": 0.026,
+          "previousCtr": 0.022727272727272728,
+          "position": 5.4,
+          "previousPosition": 6.8
+        }
+      ]
+    },
+    {
+      "id": "opportunities",
+      "title": "GSC 可行动候选",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "按页面归并的启发式候选，需核验搜索意图",
+      "columns": [
+        {
+          "key": "kind",
+          "label": "类型",
+          "type": "text"
+        },
+        {
+          "key": "page",
+          "label": "页面",
+          "type": "url"
+        },
+        {
+          "key": "query",
+          "label": "搜索词",
+          "type": "text"
+        },
+        {
+          "key": "impressions",
+          "label": "曝光",
+          "type": "number",
+          "previousKey": "prevImpressions"
+        }
+      ],
+      "rows": [
+        {
+          "kind": "CTR提升",
+          "page": "https://example.com/tools/sample",
+          "query": "sample workflow tool",
+          "impressions": 2500,
+          "prevImpressions": 2200
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "title": "站内自然搜索落地页",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "窗口内首次符合条件的落地页，每人一页；不等同首次获客 Cohort",
+      "columns": [
+        {
+          "key": "page",
+          "label": "页面",
+          "type": "url"
+        },
+        {
+          "key": "uv",
+          "label": "窗口 UV",
+          "type": "number",
+          "previousKey": "prevUv"
+        },
+        {
+          "key": "signups",
+          "label": "窗口注册",
+          "type": "number",
+          "previousKey": "prevSignups"
+        }
+      ],
+      "rows": [
+        {
+          "page": "https://example.com/tools/sample",
+          "uv": 50,
+          "prevUv": 40,
+          "signups": 4,
+          "prevSignups": 3
+        }
+      ]
+    },
+    {
+      "id": "engines",
+      "title": "搜索引擎构成",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "自然搜索 UV，排除已标记广告来源",
+      "columns": [
+        {
+          "key": "engine",
+          "label": "引擎",
+          "type": "text"
+        },
+        {
+          "key": "uv",
+          "label": "UV",
+          "type": "number",
+          "previousKey": "prevUv"
+        }
+      ],
+      "rows": [
+        {
+          "engine": "Google",
+          "uv": 260,
+          "prevUv": 200
+        },
+        {
+          "engine": "Bing",
+          "uv": 40,
+          "prevUv": 32
+        }
+      ]
+    },
+    {
+      "id": "geo",
+      "title": "GEO / AI 引荐",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "到站 UV 与 AI 提及是不同对象，不构成曝光漏斗；缺探针留空",
+      "columns": [
+        {
+          "key": "engine",
+          "label": "引擎",
+          "type": "text"
+        },
+        {
+          "key": "uv",
+          "label": "引荐 UV",
+          "type": "number",
+          "previousKey": "prevUv"
+        },
+        {
+          "key": "mentions",
+          "label": "提及次数",
+          "type": "number",
+          "previousKey": "prevMentions"
+        }
+      ],
+      "rows": [
+        {
+          "engine": "AI engine A",
+          "uv": 45,
+          "prevUv": 30,
+          "mentions": null,
+          "prevMentions": null
+        }
+      ]
+    },
+    {
+      "id": "keywords",
+      "title": "自然排名关键词",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "未查询商业供应商，Volume/KD 故意留空，不编造",
+      "columns": [
+        {
+          "key": "query",
+          "label": "关键词",
+          "type": "text"
+        },
+        {
+          "key": "volume",
+          "label": "US Volume",
+          "type": "number",
+          "previousKey": "prevVolume"
+        },
+        {
+          "key": "global",
+          "label": "Global Volume",
+          "type": "number",
+          "previousKey": "prevGlobal"
+        },
+        {
+          "key": "kd",
+          "label": "KD",
+          "type": "number",
+          "previousKey": "prevKd"
+        },
+        {
+          "key": "sourceUrl",
+          "label": "证据",
+          "type": "url"
+        }
+      ],
+      "rows": [
+        {
+          "query": "sample keyword",
+          "volume": null,
+          "prevVolume": null,
+          "global": null,
+          "prevGlobal": null,
+          "kd": null,
+          "prevKd": null,
+          "sourceUrl": "https://example.com/source"
+        }
+      ]
+    },
+    {
+      "id": "daily",
+      "title": "每日搜索趋势",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-01",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-08-17",
+        "end": "2026-08-31"
+      },
+      "timezone": "UTC",
+      "scope": "合成时间序列；真实数据按 GSC PT 日；演示截取 15 天",
+      "columns": [
+        {
+          "key": "date",
+          "label": "日期",
+          "type": "date"
+        },
+        {
+          "key": "clicks",
+          "label": "Google 点击",
+          "type": "number",
+          "previousKey": "previousClicks"
+        }
+      ],
+      "rows": [
+        {
+          "date": "2026-09-01",
+          "clicks": 13,
+          "previousClicks": 10
+        },
+        {
+          "date": "2026-09-02",
+          "clicks": 16,
+          "previousClicks": 12
+        },
+        {
+          "date": "2026-09-03",
+          "clicks": 19,
+          "previousClicks": 8
+        },
+        {
+          "date": "2026-09-04",
+          "clicks": 22,
+          "previousClicks": 10
+        },
+        {
+          "date": "2026-09-05",
+          "clicks": 10,
+          "previousClicks": 12
+        },
+        {
+          "date": "2026-09-06",
+          "clicks": 13,
+          "previousClicks": 8
+        },
+        {
+          "date": "2026-09-07",
+          "clicks": 16,
+          "previousClicks": 10
+        },
+        {
+          "date": "2026-09-08",
+          "clicks": 19,
+          "previousClicks": 12
+        },
+        {
+          "date": "2026-09-09",
+          "clicks": 22,
+          "previousClicks": 8
+        },
+        {
+          "date": "2026-09-10",
+          "clicks": 10,
+          "previousClicks": 10
+        },
+        {
+          "date": "2026-09-11",
+          "clicks": 13,
+          "previousClicks": 12
+        },
+        {
+          "date": "2026-09-12",
+          "clicks": 16,
+          "previousClicks": 8
+        },
+        {
+          "date": "2026-09-13",
+          "clicks": 19,
+          "previousClicks": 10
+        },
+        {
+          "date": "2026-09-14",
+          "clicks": 22,
+          "previousClicks": 12
+        },
+        {
+          "date": "2026-09-15",
+          "clicks": 10,
+          "previousClicks": 8
+        }
+      ]
+    },
+    {
+      "id": "visibility",
+      "title": "站外可见性",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "演示无此来源，数值留空；接入后填写对象/样本/窗口/公式",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "指标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "当前",
+          "type": "number",
+          "previousKey": "previous"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "引用域名",
+          "value": null,
+          "previous": null
+        }
+      ]
+    },
+    {
+      "id": "indexing",
+      "title": "收录覆盖",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "演示无此来源，数值留空；接入后填写对象/样本/窗口/公式",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "指标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "当前",
+          "type": "number",
+          "previousKey": "previous"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "已收录 URL",
+          "value": null,
+          "previous": null
+        }
+      ]
+    },
+    {
+      "id": "cwv",
+      "title": "Core Web Vitals",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "演示无此来源，数值留空；接入后填写对象/样本/窗口/公式",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "指标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "当前",
+          "type": "number",
+          "previousKey": "previous"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "移动端 LCP p75 (ms)",
+          "value": null,
+          "previous": null
+        }
+      ]
+    },
+    {
+      "id": "brand",
+      "title": "品牌与非品牌查询",
+      "status": "ok",
+      "source": "合成演示数据",
+      "observedAt": "2026-09-17T00:00:00Z",
+      "window": {
+        "start": "2026-09-15",
+        "end": "2026-09-15"
+      },
+      "previousWindow": {
+        "start": "2026-09-14",
+        "end": "2026-09-14"
+      },
+      "timezone": "UTC",
+      "scope": "仅演示；品牌+非品牌命名查询不等于站点总量；数值为虚构",
+      "columns": [
+        {
+          "key": "metric",
+          "label": "指标",
+          "type": "text"
+        },
+        {
+          "key": "value",
+          "label": "本期",
+          "type": "number",
+          "previousKey": "previous"
+        }
+      ],
+      "rows": [
+        {
+          "metric": "非品牌命名查询点击",
+          "value": 420,
+          "previous": 350
+        },
+        {
+          "metric": "Google 总点击",
+          "value": 690,
+          "previous": 620
+        },
+        {
+          "metric": "Google 总曝光",
+          "value": 36000,
+          "previous": 30000
+        }
+      ]
+    }
+  ],
+  "companyDomain": "example.com"
+}
