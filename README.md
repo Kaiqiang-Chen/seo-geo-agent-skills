@@ -88,7 +88,25 @@ cd "seo&geo/seo-dashboard-portable/assets/template" && node --test
 
 - 所有 Skill 均遵循**只读调研优先、付费 API 先报价再执行、生产写入须人工当次确认**的安全边界。
 - 仓库内所有示例域名、测试夹具均为虚构占位（`example.com` / `*.example`），不含任何真实公司业务数据、凭据或内部路径。
-- 欢迎在 X（[@ken_ckq](https://x.com/ken_ckq)）交流海外 SEO / GEO 实战与工程化落地经验。
+## 交流与联系
+
+欢迎交流海外 SEO / GEO 实战、工具化工作流与独立站增长经验：
+
+- **微信**：`KennethCh_`
+- **X (Twitter)**：[@ken_ckq](https://x.com/ken_ckq)
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/wechat-qr.png" alt="WeChat QR Code (KennethCh_)" width="180" /><br />
+      <strong>微信：KennethCh_</strong>
+    </td>
+    <td align="center">
+      <img src="assets/x-qr.png" alt="X QR Code (@ken_ckq)" width="180" /><br />
+      <strong>X：@ken_ckq</strong>
+    </td>
+  </tr>
+</table>
 
 ## License
 
